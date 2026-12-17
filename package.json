@@ -1,0 +1,44 @@
+{
+  "name": "@dmcaai/mcp-server",
+  "version": "1.2.0",
+  "description": "Official DMCA AI MCP Server for registered, Telegram-verified dmcaai.com members — check Google DMCA takedowns, submit §512(g) recovery orders, and track order status.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "dmcaai-mcp": "./bin/dmcaai-mcp.mjs"
+  },
+  "files": [
+    "bin/dmcaai-mcp.mjs",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/dmcaai-mcp.mjs",
+    "test": "node --test ./test/mcp.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "dmca",
+    "dmca-recovery",
+    "dmca-takedown",
+    "copyright",
+    "google-search",
+    "lumen",
+    "seo",
+    "dmcaai"
+  ],
+  "author": "DMCA AI (khiet@dmcaai.com)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dmcaai/dmcaai-mcp.git"
+  },
+  "homepage": "https://dmcaai.com/en/api/#mcp-server",
+  "bugs": {
+    "url": "https://github.com/dmcaai/dmcaai-mcp/issues"
+  }
+}

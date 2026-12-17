@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dmcaai/dmcaai-mcp",
+  "title": "DMCA AI MCP Server",
+  "description": "Check Google Search DMCA §512(c) takedowns, submit no-upfront-payment §512(g) recovery or takedown orders, track live order status, and stamp RFC 3161 copyright proofs via dmcaai.com.",
+  "version": "1.2.0",
+  "repository": {
+    "url": "https://github.com/dmcaai/dmcaai-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://dmcaai.com/en/api/#mcp-server",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "github:dmcaai/dmcaai-mcp",
+      "version": "1.2.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "DMCAAI_API_KEY",
+          "description": "Personal DMCA AI member API key (dmca_live_...). Requires free registration at https://dmcaai.com/dashboard/ and 1-click Telegram verification via @dmcaaibot.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
